@@ -8,7 +8,6 @@ FICHIER README - PORTFOLIO PERSONNEL EN LIGNE
 - Numéro d'inscription : 2199359
 
 2. INTERACTION JAVASCRIPT
-- Numéro de l'interaction JavaScript : Interaction n° 9
 - Description : Validation du formulaire de contact avant l'envoi (vérification que tous les champs sont
  remplis, que le nom contient au moins 3 caractères, que l'email contient le caractère « @ » et que le message
   contient au moins 10 caractères).
