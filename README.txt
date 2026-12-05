@@ -37,7 +37,6 @@ FICHIER README - PORTFOLIO PERSONNEL EN LIGNE
 
 5. BONUS - MISE EN LIGNE
 - Lien GitHub Page :https://github.com/bouchamiatessnim-stack
-- Lien GitHub Page :https://github.com/bouchamiatessnim-stack
 6.les images de html:
 Illustration Web : Création d'une représentation visuelle d'une fenêtre de navigateur avec HTML et CSS, en utilisant des formes, des couleurs et des blocs pour illustrer un projet web.
 
